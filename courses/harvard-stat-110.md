@@ -4,10 +4,13 @@
 
 | Lecture | Current topic | Last updated |
 | :-----: | ------------- | ------------ |
-| `░░░░░░░░░░` **1 of 35** | Story Proofs, Axioms of Probability | 2026-11-27 |
+| `█░░░░░░░░░` **4 of 35** | Conditioning Continued, Law of Total Probability | 2026-12-02 |
 
 ## Lectures completed
 
 | # | Topic |
 | :-: | ----- |
 | 1 | Probability and Counting |
+| 2 | Story Proofs, Axioms of Probability |
+| 3 | Birthday Problem, Properties of Probability |
+| 4 | Conditional Probability |
