@@ -4,7 +4,7 @@
 
 | Lecture | Current topic | Last updated |
 | :-----: | ------------- | ------------ |
-| `█░░░░░░░░░` **2 of 23** | Technology and Invention in Finance | 2026-12-02 |
+| `███░░░░░░░` **8 of 23** | Corporate Stocks | 2026-12-06 |
 
 ## Lectures completed
 
@@ -12,3 +12,9 @@
 | :-: | ----- |
 | 1 | Introduction and What this Course Will Do for You and Your Purposes |
 | 2 | Risk and Financial Crises |
+| 3 | Technology and Invention in Finance |
+| 4 | Portfolio Diversification and Supporting Financial Institutions |
+| 5 | Insurance, the Archetypal Risk Management Institution, its Opportunities and Vulnerabilities |
+| 6 | Guest Speaker David Swensen |
+| 7 | Efficient Markets |
+| 8 | Theory of Debt, Its Proper Role, Leverage Cycles |
