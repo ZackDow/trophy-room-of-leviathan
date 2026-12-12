@@ -4,7 +4,7 @@
 
 | Lecture | Current topic | Last updated |
 | :-----: | ------------- | ------------ |
-| `███░░░░░░░` **8 of 23** | Corporate Stocks | 2026-12-06 |
+| `████░░░░░░` **9 of 23** | Real Estate | 2026-12-12 |
 
 ## Lectures completed
 
@@ -18,3 +18,4 @@
 | 6 | Guest Speaker David Swensen |
 | 7 | Efficient Markets |
 | 8 | Theory of Debt, Its Proper Role, Leverage Cycles |
+| 9 | Corporate Stocks |

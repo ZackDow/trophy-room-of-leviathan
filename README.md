@@ -22,7 +22,7 @@ Everything I finish outside my degree, committed when it's done.
 | 🟨 [CS50 SQL (2025)](courses/cs50-sql.md) | `██████░░░░` 4 of 7 problem sets |
 | 🟨 [Stanford CS145 Databases](courses/stanford-cs145.md) | `██░░░░░░░░` Topic 4 of 17 |
 | 🟨 [Harvard Stat 110 Probability](courses/harvard-stat-110.md) | `█░░░░░░░░░` Lecture 4 of 35 |
-| 🟨 [Yale Financial Markets (2011)](courses/yale-financial-markets.md) | `███░░░░░░░` Lecture 8 of 23 |
+| 🟨 [Yale Financial Markets (2011)](courses/yale-financial-markets.md) | `████░░░░░░` Lecture 9 of 23 |
 | 🟨 [LeetCode SQL 50](leetcode/sql-50.md) | `██████░░░░` 29 of 50 problems |
 | 🟨 [OverTheWire Leviathan](security/overthewire/leviathan.md) | `██████░░░░` 4 of 7 levels |
 | 🟨 [OverTheWire Natas](security/overthewire/natas.md) | 11 levels |
